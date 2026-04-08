@@ -1,0 +1,181 @@
+/* src/pages/DashboardPage.css */
+
+.loading-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.dashboard-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.dashboard-sub {
+  font-size: 0.775rem;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  margin-top: 0.15rem;
+}
+
+.export-btn {
+  font-size: 0.8rem;
+  padding: 0.4rem 0.75rem;
+  flex-shrink: 0;
+}
+
+/* ── Stats grid ─────────────────────────────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.stat-tile {
+  text-align: center;
+  padding: 1rem 0.75rem;
+}
+
+.stat-emoji {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.stat-value {
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-top: 0.3rem;
+}
+
+/* ── Chart cards ────────────────────────────────────────────────────────────── */
+.chart-card {
+  margin-bottom: 0;
+}
+
+.chart-title {
+  font-size: 0.775rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.chart-tooltip {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+.tooltip-label {
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+/* ── Habit bars ─────────────────────────────────────────────────────────────── */
+.habit-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.habit-bar-row {}
+
+.habit-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+
+.habit-bar-label {
+  font-size: 0.825rem;
+  color: var(--text-secondary);
+}
+
+.habit-bar-pct {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-green);
+  font-weight: 700;
+}
+
+.habit-bar-pct.missed {
+  color: var(--accent-red);
+}
+
+.habit-bar-track {
+  background: var(--bg-hover);
+  border-radius: 4px;
+  height: 6px;
+  overflow: hidden;
+}
+
+.habit-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+/* ── Suggestion card ────────────────────────────────────────────────────────── */
+.suggestion-card {
+  border-color: rgba(96, 165, 250, 0.25);
+  background: linear-gradient(135deg, var(--bg-card), rgba(96, 165, 250, 0.04));
+}
+
+.suggestion-text {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+/* ── Totals card ────────────────────────────────────────────────────────────── */
+.totals-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.total-item {}
+
+.total-value {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.total-label {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── Section spacing ────────────────────────────────────────────────────────── */
+.page-wrapper .card + .card {
+  margin-top: 0; /* gaps handled by flex gap in TrackerPage */
+}
